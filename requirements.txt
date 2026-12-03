@@ -1,0 +1,8 @@
+psycopg[binary]==3.3.6
+SQLAlchemy==2.1.6
+alembic==1.20.1
+python-dotenv==1.2.4
+openpyxl==3.1.5
+requests
+pandas
+pytest==9.2.0

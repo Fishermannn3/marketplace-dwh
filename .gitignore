@@ -1,0 +1,7 @@
+.env
+keys.txt
+raw/
+logs/
+data/
+__pycache__/
+*.dump
